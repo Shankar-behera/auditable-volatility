@@ -1,6 +1,6 @@
 # Volatility forecast track record
 
-_Last updated: 2026-11-26T03:40:42+00:00_
+_Last updated: 2026-11-27T03:41:26+00:00_
 
 Automated record of volatility forecasts and their realized outcomes. Every forecast is logged at prediction time and cannot be revised; every outcome is filled in when the forecast horizon elapses. See [METHODOLOGY.md](../METHODOLOGY.md) for the model and evaluation description.
 
