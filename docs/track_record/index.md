@@ -1,12 +1,12 @@
 # Volatility forecast track record
 
-_Last updated: 2026-12-11T10:58:44+00:00_
+_Last updated: 2026-12-12T11:17:15+00:00_
 
 Automated record of volatility forecasts and their realized outcomes. Every forecast is logged at prediction time and cannot be revised; every outcome is filled in when the forecast horizon elapses. See [METHODOLOGY.md](../METHODOLOGY.md) for the model and evaluation description.
 
 | Ticker | Pending | Resolved | Latest forecast | Latest origin | All-time corr |
 |---|---|---|---|---|---|
-| [GSPC](GSPC.md) | 10 | 49 | `0.013598` | 2026-12-10 | +0.406 |
+| [GSPC](GSPC.md) | 10 | 50 | `0.012622` | 2026-12-11 | +0.387 |
 
 ---
 
