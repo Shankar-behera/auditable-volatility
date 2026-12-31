@@ -1,18 +1,18 @@
 # GSPC — volatility forecast track record
 
-_Last updated: 2026-12-30T02:00:25+00:00_
+_Last updated: 2026-12-31T01:48:28+00:00_
 
 This is an automatically generated record of every volatility forecast made by this system for this ticker, and every subsequent realized outcome. The model is GARCH(1,1). The forecast is a `horizon`-day-ahead volatility estimate; the target is the realized standard deviation over the next `horizon` observed returns. See [METHODOLOGY.md](../METHODOLOGY.md) for the full description.
 
 ## Current status
 
-- **Latest prediction**: `GSPC_2026-12-29_10`
-  - Origin date: 2026-12-29
-  - Forecast volatility (10.0-day): `0.010069`
+- **Latest prediction**: `GSPC_2026-12-30_10`
+  - Origin date: 2026-12-30
+  - Forecast volatility (10.0-day): `0.009945`
   - Screen flagged: `False`
-  - Recorded at: 2026-12-30T02:00:23+00:00
+  - Recorded at: 2026-12-31T01:48:26+00:00
 
-- **Pending predictions**: 9
+- **Pending predictions**: 10
 - **Resolved predictions**: 61
 
 ## Accuracy (all resolved predictions)
@@ -111,6 +111,7 @@ This is an automatically generated record of every volatility forecast made by t
 | 2026-12-24 | 10 | `0.011280` | False |
 | 2026-12-28 | 10 | `0.010593` | False |
 | 2026-12-29 | 10 | `0.010069` | False |
+| 2026-12-30 | 10 | `0.009945` | False |
 
 ---
 
