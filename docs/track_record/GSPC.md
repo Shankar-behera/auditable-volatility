@@ -1,36 +1,36 @@
 # GSPC — volatility forecast track record
 
-_Last updated: 2026-12-31T01:48:28+00:00_
+_Last updated: 2027-01-01T01:58:04+00:00_
 
 This is an automatically generated record of every volatility forecast made by this system for this ticker, and every subsequent realized outcome. The model is GARCH(1,1). The forecast is a `horizon`-day-ahead volatility estimate; the target is the realized standard deviation over the next `horizon` observed returns. See [METHODOLOGY.md](../METHODOLOGY.md) for the full description.
 
 ## Current status
 
-- **Latest prediction**: `GSPC_2026-12-30_10`
-  - Origin date: 2026-12-30
-  - Forecast volatility (10.0-day): `0.009945`
+- **Latest prediction**: `GSPC_2026-12-31_10`
+  - Origin date: 2026-12-31
+  - Forecast volatility (10.0-day): `0.009898`
   - Screen flagged: `False`
-  - Recorded at: 2026-12-31T01:48:26+00:00
+  - Recorded at: 2027-01-01T01:58:03+00:00
 
 - **Pending predictions**: 10
-- **Resolved predictions**: 61
+- **Resolved predictions**: 62
 
 ## Accuracy (all resolved predictions)
 
-- Mean absolute error: `0.004485`
-- RMSE: `0.005704`
-- Mean error (bias): `-0.001639`
-- Pearson correlation (forecast vs target): `+0.365`
+- Mean absolute error: `0.004416`
+- RMSE: `0.005658`
+- Mean error (bias): `-0.001609`
+- Pearson correlation (forecast vs target): `+0.364`
 - First origin: 2024-09-01
-- Last origin: 2026-12-14
+- Last origin: 2026-12-16
 
 ## Accuracy (last 30 resolved)
 
 - N: 30
-- Mean absolute error: `0.005814`
-- RMSE: `0.006702`
-- Mean error (bias): `-0.002608`
-- Pearson correlation: `-0.557`
+- Mean absolute error: `0.005509`
+- RMSE: `0.006482`
+- Mean error (bias): `-0.002290`
+- Pearson correlation: `-0.523`
 
 ## Resolved predictions
 
@@ -97,12 +97,12 @@ This is an automatically generated record of every volatility forecast made by t
 | 2026-12-10 | 10 | `0.013598` | `0.012417` | `0.001182` |
 | 2026-12-11 | 10 | `0.012622` | `0.012575` | `0.000047` |
 | 2026-12-14 | 10 | `0.012342` | `0.011714` | `0.000628` |
+| 2026-12-16 | 10 | `0.011917` | `0.011716` | `0.000201` |
 
 ## Pending predictions
 
 | Origin | Horizon | Forecast | Screen |
 |---|---|---|---|
-| 2026-12-16 | 10 | `0.011917` | False |
 | 2026-12-17 | 10 | `0.014675` | False |
 | 2026-12-18 | 10 | `0.014265` | False |
 | 2026-12-21 | 10 | `0.013338` | False |
@@ -112,6 +112,7 @@ This is an automatically generated record of every volatility forecast made by t
 | 2026-12-28 | 10 | `0.010593` | False |
 | 2026-12-29 | 10 | `0.010069` | False |
 | 2026-12-30 | 10 | `0.009945` | False |
+| 2026-12-31 | 10 | `0.009898` | False |
 
 ---
 
